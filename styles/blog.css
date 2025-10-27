@@ -1,0 +1,11 @@
+h1{
+    color: blue;
+    text-decoration: underline;
+}
+.blog{
+    margin: 40px;
+    border: 10px solid tomato;
+    padding: 10px;
+    text-align: center;
+    box-shadow: 10px 10px 10px violet;
+}
